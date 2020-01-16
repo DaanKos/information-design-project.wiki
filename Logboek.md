@@ -29,3 +29,8 @@ Ik ben begonnen met de opbouw van de pagina en welke structuur daarbij het handi
 Na styling toe te passen op de verschillende elementen, kom ik dan op dit soort planeten uit:
 
 ![Voorbeeld planeten](https://i.imgur.com/NGakebR.png)
+
+## Week 2:
+Aan het begin van week 2 hebben we de laatste feedback op ons concept gekregen vanuit pointer, en op de vrijdag van week 1 hebben we ook nog wat feedback gekregen.
+
+Verder heb ik in de tweede week heb ik veel geworsteld met het omzetten van de echte dataset, wat een csv file is, naar iets waar ik gemakkelijk mee aan de slag kan in de uitwerking. Zoals op de concept pagina staat beschreven is er een filter functie (alleen entries uit een bepaalde stad visualiseren) 
