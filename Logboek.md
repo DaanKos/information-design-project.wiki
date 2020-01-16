@@ -27,4 +27,5 @@ Ik ben begonnen met de opbouw van de pagina en welke structuur daarbij het handi
 
 
 Na styling toe te passen op de verschillende elementen, kom ik dan op dit soort planeten uit:
+
 ![Voorbeeld planeten](https://i.imgur.com/NGakebR.png)
