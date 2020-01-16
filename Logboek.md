@@ -1,6 +1,6 @@
 Nog niet bekend met het concept? Check dan eerst de concept pagina.
 
-Week 1:
+## Week 1:
 
 In de eerste week ben ik begonnen met het verwerkelijken van ons concept in een werkend prototype met echte data.
 Hiervoor heb ik in het begin vooral testdata gebruikt, dit zijn een paar rijen uit de dataset, in dit geval alle zorginstellingen uit Amsterdam in 2018.
@@ -23,3 +23,6 @@ Ik ben begonnen met de opbouw van de pagina en welke structuur daarbij het handi
   </div>
 </div>
 ```
+
+Dit resulteert in planeten die er als volgt uitzien
+![Voorbeeld planeten](https://i.imgur.com/NGakebR.png)
